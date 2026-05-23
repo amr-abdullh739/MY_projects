@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>اكاديمية تعلم أونلاين</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Tahoma,sans-serif;
+}
+
+body{
+    direction:rtl;
+    background:#f5f7fb;
+    color:#222;
+}
+
+/* ================= NAVBAR ================= */
+
+nav{
+    width:100%;
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#0077ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#0077ff;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    width:100%;
+    min-height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1600&auto=format&fit=crop");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero-content{
+    color:white;
+    max-width:800px;
+}
+
+.hero-content h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.hero-content p{
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.hero-content a{
+    display:inline-block;
+    text-decoration:none;
+    background:#0077ff;
+    color:white;
+    padding:15px 35px;
+    border-radius:12px;
+    font-size:20px;
+    transition:0.3s;
+}
+
+.hero-content a:hover{
+    background:#005ed1;
+    transform:translateY(-5px);
+}
+
+/* ================= SECTION TITLE ================= */
+
+.title{
+    text-align:center;
+    margin:70px 0 40px;
+}
+
+.title h2{
+    font-size:40px;
+    color:#0077ff;
+}
+
+/* ================= COURSES ================= */
+
+.courses{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+    padding-bottom:70px;
+}
+
+.course-card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.4s;
+}
+
+.course-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.course-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.course-content{
+    padding:25px;
+}
+
+.course-content h3{
+    color:#0077ff;
+    margin-bottom:15px;
+    font-size:25px;
+}
+
+.course-content p{
+    line-height:1.8;
+    margin-bottom:12px;
+    color:#555;
+}
+
+.course-content a{
+    display:inline-block;
+    text-decoration:none;
+    background:#0077ff;
+    color:white;
+    padding:12px 22px;
+    border-radius:10px;
+    margin-top:10px;
+    transition:0.3s;
+}
+
+.course-content a:hover{
+    background:#005ed1;
+}
+
+/* ================= FEATURES ================= */
+
+.features{
+    background:white;
+    padding:80px 8%;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.feature{
+    background:#f5f7fb;
+    padding:35px;
+    text-align:center;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.feature:hover{
+    background:#0077ff;
+    color:white;
+    transform:scale(1.05);
+}
+
+.feature h3{
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.contact h2{
+    color:#0077ff;
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.contact p{
+    margin-bottom:30px;
+    font-size:18px;
+}
+
+.contact a{
+    display:inline-block;
+    margin:10px;
+    text-decoration:none;
+    background:#0077ff;
+    color:white;
+    padding:14px 28px;
+    border-radius:12px;
+    transition:0.3s;
+}
+  
+  .contact a:hover{
+    background:#005ed1;
+    transform:translateY(-5px);
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#111827;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .hero-content h1{
+        font-size:38px;
+    }
+
+    .hero-content p{
+        font-size:18px;
+    }
+
+    .title h2{
+        font-size:30px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav>
+
+<div class="logo">
+أكاديمية أونلاين
+</div>
+
+<ul>
+<li><a href="#omar">الرئيسية</a></li>
+<li><a href="#ali">الكورسات</a></li>
+<li><a href="#khaled">المميزات</a></li>
+<li><a href="#amr">تواصل معنا</a></li>
+</ul>
+
+</nav>
+
+<!-- ================= HERO ================= -->
+
+<section id="omar" class="hero">
+
+<div class="hero-content">
+
+<h1>تعلم البرمجة من الصفر حتى الاحتراف</h1>
+
+<p>
+ابدأ رحلتك في تطوير الويب والبرمجة مع أفضل الكورسات التعليمية
+بشرح مبسط واحترافي يناسب الجميع
+</p>
+
+<a href="#">ابدأ التعلم الآن</a>
+
+</div>
+
+</section>
+
+<!-- ================= COURSES ================= -->
+
+
+<section id="ali"    class="courses">
+
+    
+<div class="title">
+<h2>الكورسات المتوفرة</h2>
+</div>
+    
+<div  class="course-card">
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop">
+
+<div class="course-content">
+
+<h3>دورة HTML</h3>
+
+<p>
+تعلم إنشاء صفحات الويب من الصفر باستخدام HTML
+</p>
+
+<p>عدد الدروس : 12</p>
+
+<a href="/storage/emulated/0/Download/AQOxsk9Uw07n9CRpjpxYDC7pcpy51p-UFahORLHCO5ISV066JfBGAW9IWpAHjqdw8B5UXZhvX5v4h0eXXiP9H10Xs-c7JqRVQDZTpPV5ExxgVbqDD7xzf3vhoenLVECo.mp4">عرض الدورة</a>
+
+</div>
+
+</div>
+
+<div class="course-card">
+
+<img src="https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?q=80&w=1200&auto=format&fit=crop">
+
+<div class="course-content">
+
+<h3>دورة CSS</h3>
+
+<p>
+تعلم تصميم المواقع بشكل احترافي باستخدام CSS
+</p>
+
+<p>عدد الدروس : 15</p>
+
+<a href="#">عرض الدورة</a>
+
+</div>
+
+</div>
+
+<div class="course-card">
+
+<img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=1200&auto=format&fit=crop">
+
+<div class="course-content">
+
+<h3>دورة JavaScript</h3>
+
+<p>
+تعلم برمجة المواقع وإضافة التفاعلات الاحترافية
+</p>
+
+<p>عدد الدروس : 20</p>
+
+<a href="#">عرض الدورة</a>
+
+</div>
+
+</div>
+
+<div class="course-card">
+
+<img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop">
+
+<div class="course-content">
+
+<h3>دورة Java</h3>
+
+<p>
+تعلم برمجة تطبيقات الأندرويد باستخدام Java
+</p>
+
+<p>عدد الدروس : 18</p>
+
+<a href="#">عرض الدورة</a>
+
+</div>
+
+</div>
+
+<div class="course-card">
+
+<img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?q=80&w=1200&auto=format&fit=crop">
+
+<div class="course-content">
+
+<h3>دورة Python</h3>
+
+<p>
+تعلم تحليل البيانات والذكاء الاصطناعي باستخدام Python
+</p>
+
+<p>عدد الدروس : 17</p>
+
+<a href="#">عرض الدورة</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= FEATURES ================= -->
+
+<div class="title">
+<h2>لماذا نحن ؟</h2>
+</div>
+
+<section id="khaled" class="features">
+
+<div class="feature">
+<h3>شرح احترافي</h3>
+<p>شرح مبسط ومناسب لجميع المستويات</p>
+</div>
+
+<div class="feature">
+<h3>دعم مستمر</h3>
+<p>مساعدة الطلاب والإجابة على جميع الأسئلة</p>
+</div>
+
+<div class="feature">
+<h3>مشاريع عملية</h3>
+<p>تطبيق عملي حقيقي بعد كل دورة</p>
+</div>
+
+<div class="feature">
+<h3>شهادات معتمدة</h3>
+<p>احصل على شهادة بعد إنهاء الكورس</p>
+</div>
+
+</section>
+
+<!-- ================= CONTACT ================= -->
+
+<section id="amr" class="contact">
+
+<h2>تواصل معنا</h2>
+
+<p>
+يمكنك التواصل معنا عبر البريد الإلكتروني أو الواتساب
+</p>
+
+<a href="mailto:amrabdullahalameri@gmail.com">
+البريد الإلكتروني
+</a>
+
+<a href="+967739605503">
+واتساب
+</a>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+جميع الحقوق محفوظة © 2026 أكاديمية أونلاين
+</p>
+
+</footer>
+
+</body>
+</html>
